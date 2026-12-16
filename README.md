@@ -6,3 +6,4 @@ Bu depo, bilgisayar mühendisliği derslerimde ve bireysel çalışmalarımda ye
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 17.12.2026 | C++ Dinamik Bellek Yönetimi | [cpp/dinamik-bellek.md](cpp/dinamik-bellek.md) |
